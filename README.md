@@ -13,7 +13,7 @@ This project analyzes crime data to identify trends across cities, victim demogr
 
 ---
 
-## 📊 Dashboard & Story
+## 📊 Dashboard 
 
 ### 🔹 Dashboard
 ![Dashboard](tableau_dashboard.png)
@@ -31,3 +31,7 @@ This project analyzes crime data to identify trends across cities, victim demogr
 
 ## 🔗 Tableau Public Link
 https://public.tableau.com/app/profile/lubaba.n/viz/Book1_17721276922320/Dashboard1
+
+
+👤 Author
+  Lubaba
